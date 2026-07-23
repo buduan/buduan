@@ -13,6 +13,8 @@ Thanks for your follow!
 - **From:** 黑龙江省大庆市 Daqing, Heilongjiang, China
 - **Current Base:** Ningbo, Zhejiang, China
 - **Current:**
+    - 腾讯，PCG 社交线(QQ)，开发实习生 (2026.05 - 至今)  
+      Software Engineer (Intern) at PCG Social(QQ), Tencent  
     - 宁波诺丁汉大学，2027届计算机系本科学生   
       UG Student, BSc Computer Science, Class of 2027, Uni of Nottingham Ningbo  
     - 宁波诺丁汉大学，计算机爱好者协会主席团成员  
