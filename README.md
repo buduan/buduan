@@ -51,19 +51,6 @@ Thanks for your follow!
   <img src="https://gh-readme-stats.vercel.app/api/top-langs/?username=buduan&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=HTML,Smarty,AngelScript" alt="Top Languages" height="170"/>
 </div>
 
-## 🙏 Seek for intern opportunity
-
-If you think my experience is a good fit, please feel free to view my [CV](https://cv.ibuduan.com) and contact me via email.
-
-I would be extremely grateful if you could offer me an internship opportunity.
-
-如果你觉得我的经历合适，可以访问我的简历，并通过邮箱联系我。
-
-如果你能为我提供一份实习机会，我将不胜感激
-
-
-
-
 <!---
 buduan/buduan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
