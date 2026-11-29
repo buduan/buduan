@@ -28,22 +28,25 @@ Thanks for your follow!
 ## Tech Stack
 
 - **Web Dev:**
-    - Vue: Vue.js 3, Vite, Vitest, VueUse, Nuxt
+    - Vue: Vue 3, Vite, Vitest, VueUse, Nuxt
     - React (Learning): React, Next.js
     - Style: TailwindCSS, SCSS
     - Component: ShadCN-vue, NuxtUI, Element Plus
-    - Node: Express.js
+    - Node: Express.js, Koa
     - DataBase: MongoDB, PostgreSQL
+    - Backend: Golang
 
 - **Mobile Dev:**
-    - Cross-platform: React-Native
+    - Cross-platform: Kotlin Compose, React-Native (Learning)
     - iOS: Swift (Learning)
+
 - **AI Agent:**
     - Tool Chain: LangChain, Dify.ai
 
 - **MISC:**
     - Git
     - Docker
+    - Kubernetes
 
 ## GitHub REPOs
 <div align="center">
