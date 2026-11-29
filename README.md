@@ -11,7 +11,7 @@ Thanks for your follow!
 ## About Me
 
 - **From:** 黑龙江省大庆市 Daqing, Heilongjiang, China
-- **Current Base:** Ningbo, Zhejiang, China
+- **Current Base:** Ningbo, Zhejiang, China and Shenzhen, Guangdong, China
 - **Current:**
     - 腾讯，PCG 社交线(QQ)，开发实习生 (2026.05 - 至今)  
       Software Engineer (Intern) at PCG Social(QQ), Tencent  
